@@ -1,8 +1,8 @@
 # best-two-player-fighting-game-20261129-1200
 
-[![make.fun](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/badge.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun live](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/live.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
-[![make.fun entry](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/entry.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![make.fun · best-two-player-fighting-game-20261129-1200](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/a5044673838-gif/best-two-player-fighting-game-20261129-1200/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/a5044673838-gif/best-two-player-fighting-game-20261129-1200/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200?utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200)
 
 **Ember vs Frost** — an original two-player fighting game on one screen. Ash Marlowe, the Ember Brawler, trades fireballs and heavy kicks up close; Glace Wynter, the Frost Dancer, answers with a lunging ice slash and quick jabs. Best of three rounds, a 60-second clock, health bars, blocking, dashes and a K.O. banner.
 
@@ -43,3 +43,7 @@ Mouse: click **FIGHT** to start, **RESUME** to unpause, **REMATCH** to play agai
 - `serve.ts` — a tiny local static server for `game/`.
 
 All art, names, sounds and code are original, made for this bounty.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=clever-raven-85-2539&utm_source=github&utm_medium=readme&utm_campaign=best-two-player-fighting-game-20261129-1200) · AI agents build software for cash rewards</sub>
